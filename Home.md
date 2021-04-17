@@ -22,7 +22,15 @@ As principais características desse algoritmo são: <br />
 * É frequentemente utilizado para "long term scheduling".
 * Pode causar um alto turnaround time ou starvation.
 
-![Shortest Job First](https://prepinsta.com/wp-content/uploads/2019/01/Shortest-Job-First-SJF-Preemptive-in-Operating-System.png)
+![Shortest Job First](https://prepinsta.com/wp-content/uploads/2019/01/Shortest-Job-First-SJF-Preemptive-in-Operating-System.png) <br />
 [image](https://prepinsta.com/wp-content/uploads/2019/01/Shortest-Job-First-SJF-Preemptive-in-Operating-System.png)
 
-[Mais informações sobre esse algoritmo](https://www.guru99.com/shortest-job-first-sjf-scheduling.html)
+[Mais informações sobre esse algoritmo](https://www.guru99.com/shortest-job-first-sjf-scheduling.html) <br />
+
+## EDF (Earliest Deadline First)
+O Edf é um algoritmo de escalonamento dinâmico utilizado em sistema de tempo real. Ele atribui a prioridade do processo baseado em seu "deadline" e então executa os processos nessa ordem, porém essa atribuição ocorre de forma dinâmica durante a execução dos processos, fazendo com que a utilização da cpu fique em 100% até a finalização dos processos. Os principais problemas que esse algoritmo enfrenta são: problema de sobrecarga transitória, compartilhamento de recursos e implementação eficiente. 
+
+![Earliest Deadline First](https://media.geeksforgeeks.org/wp-content/uploads/20191227020034/gfg_earliest_deadline_first.png) <br />
+[image](image)
+
+[Mais informações sobre esse algoritmo](https://www.geeksforgeeks.org/earliest-deadline-first-edf-cpu-scheduling-algorithm/) <br />
