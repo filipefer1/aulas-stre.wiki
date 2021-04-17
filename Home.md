@@ -34,3 +34,10 @@ O Edf é um algoritmo de escalonamento dinâmico utilizado em sistema de tempo r
 [image](image)
 
 [Mais informações sobre esse algoritmo](https://www.geeksforgeeks.org/earliest-deadline-first-edf-cpu-scheduling-algorithm/) <br />
+
+## FCFS (First Come First Serve)
+O FCFS é um algoritmo de escalonamento em que a execução dos processos se baseará no tempo de chegada dos processos. É a forma mais simples de escalonar um processo, porém a performance cai bastante comparada com outros algoritmos, além de ter um tempo de espera muito alto, já que um processo com tempo de chegada baixo, mas tempo de processamento alto vai ocupar a cpu durante todo o tempo de processamento e somente quando finalizar um outro processo poderá ser executado.
+![First Come First Serve](https://www.tutorialspoint.com/operating_system/images/fcfs.jpg) <br />
+[image](https://www.tutorialspoint.com/operating_system/images/fcfs.jpg)
+
+[Mais informações sobre esse algoritmo](https://www.guru99.com/fcfs-scheduling.html) <br />
