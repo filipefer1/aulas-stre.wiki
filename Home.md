@@ -13,6 +13,13 @@ Caso retorne algo como V14.15 ou semelhante, você já pode executar os algoritm
 ### Faça o clone
 ```git clone https://github.com/filipefer1/aulas-stre.git```
 
+### Execute os algoritmos
+
+Dentro do diretório, abra o terminal e execute o seguinte comando: <br />
+```node nome_do_arquivo.js``` <br />
+Exemplo: <br />
+```node rr.js```
+
 # Algoritmos
 ## SJF (Shortest Job First)
 O SJF é um algoritmo de escalonamento onde o processo com o menor tempo de execução é escolhido para a próxima execução. <br />
@@ -43,5 +50,8 @@ O FCFS é um algoritmo de escalonamento em que a execução dos processos se bas
 [Mais informações sobre esse algoritmo](https://www.guru99.com/fcfs-scheduling.html) <br />
 
 ## RR (Round-Robin)
+O RR é um algoritmo de escalonamento utilizado principalmente em sistemas operacionais multitarefas. Ele segue a ideia de que cada processo utilize a cpu de forma igualitária. Nesse algoritmo nenhum processo possui prioridade, o que vai definir a execução é a ordem em que os processos chegam na cpu e o quantum (fatia de tempo em que cada processo pode utilizar o processamento da máquina). Por esse motivo, o rr impede a formação de starvation, porém, gasta bastante tempo nas trocas de processos, por isso, a definição do quantum é bastante importante para a melhora na performance desse algoritmo.
+![Round-Robin](https://prepinsta.com/wp-content/uploads/2019/01/Round-Robin-Algorithm-Operating-System.png) <br />
+[image](https://prepinsta.com/wp-content/uploads/2019/01/Round-Robin-Algorithm-Operating-System.png) <br />
 
-![Round-Robin](https://prepinsta.com/wp-content/uploads/2019/01/Round-Robin-Algorithm-Operating-System.png)
+[Mais informações sobre esse algoritmo](https://www.guru99.com/round-robin-scheduling-example.html) <br />
