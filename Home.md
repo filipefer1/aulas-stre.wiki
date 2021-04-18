@@ -41,3 +41,7 @@ O FCFS é um algoritmo de escalonamento em que a execução dos processos se bas
 [image](https://www.tutorialspoint.com/operating_system/images/fcfs.jpg)
 
 [Mais informações sobre esse algoritmo](https://www.guru99.com/fcfs-scheduling.html) <br />
+
+## RR (Round-Robin)
+
+![Round-Robin](https://prepinsta.com/wp-content/uploads/2019/01/Round-Robin-Algorithm-Operating-System.png)
