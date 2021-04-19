@@ -24,7 +24,7 @@ Exemplo: <br />
 ## SJF (Shortest Job First)
 O SJF é um algoritmo de escalonamento onde o processo com o menor tempo de execução é escolhido para a próxima execução. <br />
 As principais características desse algoritmo são: <br />
-* Cada agendamento do algoritmo está associado à  um processo como uma unidade de tempo para ser concluído.
+* Cada agendamento do algoritmo está associado à  um processo com uma unidade de tempo para ser concluído.
 * Esse tipo de algoritmo é recomendado para sistemas onde o tempo de espera não é critica.
 * É frequentemente utilizado para "long term scheduling".
 * Pode causar um alto turnaround time ou starvation.
